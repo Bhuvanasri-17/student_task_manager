@@ -249,6 +249,40 @@ All generated code was reviewed and tested during development.
 M Bhuvana Sri
 
 
+## Screenshots
+
+### Desktop View
+![Student Task Manager Desktop](screenshots/student-task-manager.png)
+
+### Mobile View
+![Student Task Manager Mobile](screenshots/student-task-manager-mobile.png)
+
+
+## AI-Assisted Development (CodeZero)
+
+CodeZero AI IDE was used to support project understanding and code review.
+
+### Activity 1: Project Architecture Explanation
+**Prompt:** Explain my Student Task Manager project architecture. Do not modify any files.
+
+**Outcome:** CodeZero explained the MERN architecture, including the React frontend, Express backend, MongoDB database, Mongoose model, CRUD API routes, and data flow between the components.
+
+### Activity 2: Backend Code Review
+**Prompt:** Review my backend code, especially server.js, Task.js and taskRoutes.js. Identify any possible bugs, missing validation, or error-handling improvements. Explain your suggestions in simple terms. Do not modify any files.
+
+**Outcome:** CodeZero reviewed the backend and identified improvement areas such as startup configuration, input validation, safe request-field handling, CORS configuration, invalid task ID handling, and error responses.
+
+**Verification:** The suggested changes were reviewed against the existing code. No backend changes were made as part of these two review activities.
+
+### Activity 3: Frontend Code Review
+
+**Prompt:** Review my React frontend code, especially App.jsx and App.css. Explain how task creation, editing, deletion, API integration, form validation, and responsive design work. Identify possible bugs or improvements in simple terms. Do not modify any files.
+
+**Outcome:** CodeZero reviewed the React frontend and explained task creation, editing, deletion, API integration, form validation, and responsive CSS design.
+
+**Suggested improvements:** It identified areas such as configurable API URLs, better error messages, loading indicators, and safer due-date handling.
+
+**Verification:** The review was examined without modifying the frontend files.
 
 
 
