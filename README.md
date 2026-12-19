@@ -170,6 +170,12 @@ The following operations were tested:
 
 \- Responsive mobile layout
 
+## Known Limitations
+
+- The application currently supports basic task management without user authentication.
+- The backend API URL is configured directly in the frontend.
+- Tasks are stored in a shared database and are not separated by individual users.
+
 
 
 \## Author
