@@ -118,7 +118,7 @@ student\_task\_manager/
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
+https://github.com/Bhuvanasri-17/student_task_manager.git
 
 ```
 
