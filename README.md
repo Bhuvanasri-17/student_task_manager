@@ -108,71 +108,45 @@ student\_task\_manager/
 
 
 
-\## How to Run the Project
+## How to Run the Project
 
-
-
-\### 1. Clone the repository
-
-
+### 1. Clone the repository
 
 ```bash
-
-https://github.com/Bhuvanasri-17/student_task_manager.git
-
+git clone https://github.com/Bhuvanasri-17/student_task_manager.git
+cd student_task_manager
 ```
 
+### 2. Start the backend
 
-
-\### 2. Start the backend
-
-
+Open a terminal in the project folder and run:
 
 ```bash
-
 cd backend
-
 npm install
-
-
-
-
-
-Create a .env file inside the backend folder. Copy the contents of .env.example into it and replace your\_mongodb\_connection\_string with your own MongoDB connection string.
-
 ```
 
+Create a `.env` file inside the backend folder. Copy the contents of `.env.example` into it and add your MongoDB Atlas connection string.
 
-
-npm run dev
-
-
-
-Configure your MongoDB connection string in the backend `.env` file.
-
-
-
-\### 3. Start the frontend
-
-
-
-Open another terminal:
-
-
+Then run:
 
 ```bash
-
-cd frontend
-
-npm install
-
 npm run dev
-
 ```
 
+### 3. Start the frontend
 
+Open another terminal in the project folder and run:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
 Open the local URL provided by Vite in your browser.
+
+
 
 
 
@@ -218,30 +192,6 @@ The following operations were tested:
 
 
 
-\## AI-Assisted Development
-
-
-
-AI assistance was used during development for guidance on:
-
-
-
-\- MERN project setup and folder structure.
-
-\- MongoDB Atlas connection.
-
-\- Backend API development.
-
-\- React frontend development.
-
-\- Debugging and testing.
-
-
-
-All generated code was reviewed and tested during development.
-
-
-
 \## Author
 
 
@@ -272,7 +222,7 @@ CodeZero AI IDE was used to support project understanding and code review.
 
 **Outcome:** CodeZero reviewed the backend and identified improvement areas such as startup configuration, input validation, safe request-field handling, CORS configuration, invalid task ID handling, and error responses.
 
-**Verification:** The suggested changes were reviewed against the existing code. No backend changes were made as part of these two review activities.
+**Verification:** The suggested changes were reviewed against the existing code.No backend files were modified during this review.
 
 ### Activity 3: Frontend Code Review
 
