@@ -62,48 +62,28 @@ A MERN stack application that helps students organize and manage their academic 
 
 
 
-\## Project Structure
-
-
+## Project Structure
 
 ```text
-
-student\_task\_manager/
-
+student_task_manager/
 │
-
 ├── backend/
-
 │   ├── models/
-
 │   │   └── Task.js
-
 │   ├── routes/
-
 │   │   └── taskRoutes.js
-
 │   ├── server.js
-
 │   └── .env.example
-
 │
-
 ├── frontend/
-
 │   ├── src/
-
 │   │   ├── App.jsx
-
 │   │   └── App.css
-
 │   └── package.json
-
 │
-
+├── screenshots/
 ├── .gitignore
-
 └── README.md
-
 ```
 
 
@@ -222,7 +202,7 @@ CodeZero AI IDE was used to support project understanding and code review.
 
 **Outcome:** CodeZero reviewed the backend and identified improvement areas such as startup configuration, input validation, safe request-field handling, CORS configuration, invalid task ID handling, and error responses.
 
-**Verification:** The suggested changes were reviewed against the existing code.No backend files were modified during this review.
+**Verification:** The suggested changes were reviewed against the existing code. No backend files were modified during this review.
 
 ### Activity 3: Frontend Code Review
 
